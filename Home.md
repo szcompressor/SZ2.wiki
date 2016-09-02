@@ -3,7 +3,7 @@ Today’s HPC applications are producing extremely large amounts of data, thus i
 We developed the error-bounded HPC data compressor, by proposing a novel HPC data compression method that works very effectively on compressing large-scale HPC data sets.
 
 The key features of SZ are listed below. 
-*  **Compression**: Input: a data set (or a floating-point array with any dimensions) ; Output: the compressed byte stream
+*  **Compression**: Input: a data set (or a floating-point array) with error-bound requirements; Output: the compressed byte stream
    
    **Decompression**: input: the compressed byte stream ; Output: the original data set with the compression error of each data point being within a pre-specified error bound ∆.
 
